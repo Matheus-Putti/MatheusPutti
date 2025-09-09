@@ -1,7 +1,7 @@
 ### Olá, eu sou o Matheus Putti 👋
 
 <p align="left">
-  Com uma experiência em infraestrutura e redes de computadores, estou direcionando minha carreira para o <strong>Redes de computadores</strong>.
+  Com uma experiência em infraestrutura e redes de computadores, estou direcionando minha carreira para o lado de  <strong>Redes de computadores</strong>.
 </p>
 
 ---
